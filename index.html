@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mehr — xayriya veb-platformasi</title>
+<meta name="description" content="Tasdiqlangan xayriya loyihalariga yordam bering va natijani kuzating.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230f766e'/%3E%3Cpath d='M17 8.5a3 3 0 0 0-4.2 0L12 9.3l-.8-.8A3 3 0 0 0 7 12.7l.8.8L12 17.7l4.2-4.2.8-.8a3 3 0 0 0 0-4.2z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Asosiy mazmunga o'tish</a>
+<header class="header">
+  <div class="container header__inner">
+    <a href="index.html" class="logo" aria-label="Mehr — bosh sahifa">
+      <span class="logo__mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></span>
+      Mehr
+    </a>
+    <button class="burger" aria-expanded="false" aria-controls="nav" aria-label="Menyuni ochish"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Asosiy menyu">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html" aria-current="page">Bosh sahifa</a></li>
+        <li><a class="nav__link" href="loyihalar.html">Loyihalar</a></li>
+        <li><a class="nav__link" href="index.html#qanday">Qanday ishlaydi</a></li>
+        <li><a class="nav__link" href="yordam.html">Yordam berish</a></li>
+      </ul>
+      <a href="yordam.html" class="btn btn--primary">❤ Xayriya qilish</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero">
+  <div class="container hero__grid">
+    <div>
+      <span class="eyebrow">Shaffof xayriya platformasi</span>
+      <h1>Birgalikda yaxshilikni ko'paytiramiz</h1>
+      <p class="hero__lead">Tasdiqlangan loyihalarni tanlang, bir necha bosishda yordam bering va mablag'ingiz qayerga sarflanganini kuzatib boring.</p>
+      <div class="hero__actions">
+        <a href="loyihalar.html" class="btn btn--primary">Loyihalarni ko'rish</a>
+        <a href="yordam.html" class="btn btn--ghost">Yordam berish</a>
+      </div>
+      <div class="hero__trust" aria-label="Ishonch belgilari">
+        <span>✓ Barcha loyihalar tekshirilgan</span><span>🔒 Xavfsiz to'lov</span><span>📄 Ochiq hisobot</span>
+      </div>
+    </div>
+    <div class="hero__card">
+      <span class="badge badge--urgent">⚡ Shoshilinch yordam</span>
+      <div class="hero__art m-health" style="display:grid;place-items:center">
+        <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+      </div>
+      <h2 style="font-size:1.2rem">Kichkina Samirning yurak operatsiyasi</h2>
+      <div class="progress progress--lg" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="72" aria-label="Yig'im holati"><div class="progress__bar" id="hero-pct" data-width="72"></div></div>
+      <div class="progress-meta"><strong id="hero-raised">61 200 000 so'm</strong><span id="hero-pct-text">72%</span></div>
+      <div class="progress-meta"><span id="hero-goal">maqsad: 85 000 000 so'm</span><span>9 kun qoldi</span></div>
+      <a href="loyiha.html?id=1" class="btn btn--teal btn--block" style="margin-top:1rem">Batafsil</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-label="Platforma statistikasi">
+  <div class="container stats">
+    <div class="stat"><div class="stat__num" id="total-raised" data-count="0" data-suffix=" mln">0</div><div class="stat__label">so'm yig'ildi</div></div>
+    <div class="stat"><div class="stat__num" data-count="4724">0</div><div class="stat__label">xayriyachilar</div></div>
+    <div class="stat"><div class="stat__num" data-count="9">0</div><div class="stat__label">faol loyihalar</div></div>
+    <div class="stat"><div class="stat__num" data-count="38">0</div><div class="stat__label">yakunlangan loyihalar</div></div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="section__head">
+      <div><span class="eyebrow">Dolzarb loyihalar</span><h2>Hozir sizning yordamingiz kerak</h2></div>
+      <a href="loyihalar.html" class="btn btn--ghost">Barcha loyihalar →</a>
+    </div>
+    <div class="grid-cards" id="featured"></div>
+  </div>
+</section>
+
+<section class="section" id="qanday">
+  <div class="container">
+    <div class="section__head"><div><span class="eyebrow">Jarayon</span><h2>Qanday ishlaydi?</h2></div><p>Uch oddiy qadam — va siz kimningdir hayotini o'zgartirasiz.</p></div>
+    <div class="steps">
+      <div class="step reveal"><h3>Loyihani tanlang</h3><p>Kategoriya, hudud yoki shoshilinchlik bo'yicha o'zingizga yaqin loyihani toping.</p></div>
+      <div class="step reveal"><h3>Summani kiriting</h3><p>5 000 so'mdan boshlab istalgan miqdorda, bir martalik yoki har oy.</p></div>
+      <div class="step reveal"><h3>Natijani kuzating</h3><p>Yangiliklar va hisobotlar orqali mablag' qayerga sarflanganini ko'ring.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="cta">
+      <div><h2 style="color:#fff;margin-bottom:.5rem">Kichik hissa — katta o'zgarish</h2><p>Har oy 50 000 so'm bilan bitta oilaga doimiy yordam bering.</p></div>
+      <a href="yordam.html" class="btn btn--primary">Yordam berish</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a href="index.html" class="logo">Mehr</a>
+        <p style="margin-top:1rem;max-width:36ch;font-size:.9375rem">Shaffof va ishonchli xayriya platformasi. Har bir so'm qayerga ketishini ko'rasiz.</p>
+      </div>
+      <div><h4>Platforma</h4><ul><li><a href="loyihalar.html">Loyihalar</a></li><li><a href="yordam.html">Yordam berish</a></li><li><a href="index.html#qanday">Qanday ishlaydi</a></li></ul></div>
+      <div><h4>Kategoriyalar</h4><ul><li><a href="loyihalar.html?cat=health">Sog'liq</a></li><li><a href="loyihalar.html?cat=edu">Ta'lim</a></li><li><a href="loyihalar.html?cat=water">Toza suv</a></li></ul></div>
+      <div><h4>Aloqa</h4><ul><li>+998 71 200 00 00</li><li>info@mehr.uz</li><li>Toshkent sh., Amir Temur 1</li></ul></div>
+    </div>
+    <div class="footer__bottom">© 2026 Mehr xayriya platformasi. Bu o'quv loyihasi (Web dizayn, Mustaqil ish №1, 24-variant); ma'lumotlar xayoliy.</div>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
